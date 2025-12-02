@@ -1,0 +1,96 @@
+###################################################
+# Global
+###################################################
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Env files
+.env
+*.env
+.env.*
+
+###################################################
+# Python / FastAPI
+###################################################
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+backend/.venv/
+venv/
+.env/
+
+# Distribution / build directories
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+###################################################
+# Node / React
+###################################################
+
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/.next/
+frontend/out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files for frontend
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+###################################################
+# Docker
+###################################################
+
+# Docker build cache
+**/.dockerignore
+docker-compose.override.yml
+
+###################################################
+# Editor / IDE
+###################################################
+
+# VSCode
+.vscode/
+.settings/
+*.code-workspace
+
+# JetBrains
+.idea/
+
+# Others
+*.swp
+*.swo
+
+###################################################
+# Misc
+###################################################
+
+# Temporary files
+tmp/
+temp/
